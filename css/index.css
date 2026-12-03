@@ -1,0 +1,21 @@
+
+/* Color de la letra: 	#415a82 */ 
+.container {
+  text-align: center;
+  color: #415a82;
+}
+
+h1 {
+  font-size: 20px;
+}
+
+p {
+  font-style: italic;
+}
+
+#index{
+  background-image: url("../img/full-moon.jpg");
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-attachment: fixed;
+}

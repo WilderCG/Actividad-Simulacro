@@ -1,0 +1,24 @@
+/*** CSS GENERAL ***/
+body {
+  display: flex;
+  font: 16px Georgia, Tahoma, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu__list{
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 50px;
+  background-color: #415a82;
+  padding: 20px;
+}
+
+.menu__link {
+  color: white;
+  text-decoration: none;
+}
+
+

@@ -1,0 +1,69 @@
+
+.red { background-color: #ED4337; }
+.green { background-color: #A1D3A2; }
+.blue { background-color: #50B8E7; }
+.purple { background-color: #63C; }
+.yellow { background-color: #efe200; }
+.grey {background-color: grey;}
+
+
+h1 {
+	text-align: center;
+	color: #415a82;
+	font-size: 15px;
+}
+
+.container {
+	position: relative;
+	width: 80%;
+	height: 500px;
+	border: 4px solid #415a82;
+}
+
+.red {
+	position: absolute;
+	width: 50%;
+	height: 25%;
+	top: 0;
+	left: 0;
+}
+
+.blue {
+	position: absolute;
+	width: 30%;
+	height: 50%;
+	top: 0;
+	right: 0;
+}
+
+.green {
+	position: absolute;
+	width: 70%;
+	height: 40%;
+	top: 25%;
+	left: 0;
+	
+}
+
+.purple {
+	position: absolute;
+	width: 100%;
+	height: 20%;
+	bottom: 0;
+}
+
+.yellow {
+	position: absolute;
+	width: 30%;
+	height: 30%;
+	top: 50%;
+	right: 0;
+}
+
+.grey {
+	position: absolute;
+	width: 70%;
+	height: 15%;
+	top: 65%;
+	left: 0;
+}
