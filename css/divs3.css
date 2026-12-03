@@ -28,3 +28,37 @@
 }
 
 /* A RELLENAR */
+
+h1 {
+	font-size: 20px;
+	color: #415a82;
+	text-align: center;
+}
+
+h2 {
+	font-size: 16px;
+	color: #415a82;
+}
+
+.galeria {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	align-items: center;
+	width: 60vw;
+	border: 2px solid #415a82;
+}	
+
+.simple {
+	width: 25vw;
+	height: 20vh;
+	margin: 1vh 0;
+	background-size: cover;
+	background-position: center;
+	border-radius: 8px;
+
+}
+
+.moon7 {
+	height: 40vh;
+}

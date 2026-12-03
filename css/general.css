@@ -9,11 +9,12 @@ body {
 
 .menu__list{
   display: flex;
-  justify-content: center;
+  justify-content: space-around;
   list-style: none;
-  gap: 50px;
   background-color: #415a82;
   padding: 20px;
+  width: 90vw;
+  box-sizing: border-box;
 }
 
 .menu__link {
